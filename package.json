@@ -18,7 +18,7 @@
     "eslint": "9.39.2",
     "eslint-config-next": "16.1.6",
     "langchain": "^1.5.10",
-    "next": "16.3.4",
+    "next": "16.4.6",
     "postcss": "8.5.26",
     "react": "18.2.0",
     "react-autosave": "^0.4.3",
